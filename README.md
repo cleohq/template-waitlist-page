@@ -1,2 +1,2 @@
-# template-waitlist-page
-Cleo HQ template — waitlist-page
+# {{PROJECT_NAME}}-2
+Built with Cleo HQ
